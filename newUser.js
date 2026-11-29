@@ -20,9 +20,9 @@ async function createNewUser(){
 
           // User details
         const newUser = {
-            name: "Chandra",
+            name: "Alekhya",
             city: "Visakhapatnam",
-            phone: "9876543210"
+            email: "ale@gmail.com"
         };
 
         const result = await users.insertOne(newUser);
